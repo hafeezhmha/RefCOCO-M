@@ -3,8 +3,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
+[![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)](https://github.com/hafeezhmha/RefCOCO-M/releases)
 
 > A comprehensive PyTorch toolkit for the RefCOCO-M dataset - the modernized version of RefCOCO with improved segmentation masks for referring expression segmentation tasks.
+
+> **⚠️ Note:** This is v0.1.0 - a simple baseline implementation to get started with RefCOCO-M. More advanced architectures (cross-attention, FPN decoder, Swin Transformer) are planned for future releases. See the [Roadmap](#️-roadmap) for details.
 
 ## 🎯 What is RefCOCO-M?
 
@@ -418,13 +421,24 @@ For questions, issues, or suggestions:
 
 ## 🗺️ Roadmap
 
-- [ ] Add more model architectures (Transformer-based, etc.)
-- [ ] Support for training split (when available)
-- [ ] Multi-GPU training support
+### v0.2.0 - Architecture Improvements
+- [ ] Cross-attention fusion (replace concatenation)
+- [ ] FPN-style multi-scale decoder
+- [ ] Focal loss for hard examples
+- [ ] Advanced data augmentation
+
+### v0.3.0 - Advanced Features
+- [ ] Swin Transformer backbone option
+- [ ] Transformer decoder architecture
+- [ ] Multi-task learning support
 - [ ] Model zoo with pretrained checkpoints
-- [ ] Integration with other referring expression datasets
+
+### Future
+- [ ] Multi-GPU training support (DistributedDataParallel)
+- [ ] Integration with other referring expression datasets (RefCOCO+, RefCOCOg)
 - [ ] Web demo for interactive inference
 - [ ] Comprehensive benchmarking suite
+- [ ] Support for training split (when available)
 
 ---
 
