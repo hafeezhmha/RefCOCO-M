@@ -1,0 +1,24 @@
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+datasets>=2.14.0
+transformers>=4.30.0
+huggingface-hub>=0.16.0
+
+# Image processing
+Pillow>=9.5.0
+opencv-python>=4.8.0
+pycocotools>=2.0.6
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+numpy>=1.24.0
+tqdm>=4.65.0
+pyyaml>=6.0
+
+# Optional (for advanced features)
+wandb>=0.15.0  # Experiment tracking
+tensorboard>=2.13.0  # TensorBoard logging
